@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Configurações - VIGILANTE</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Orbitron:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="bg-grid"></div>
+
+<header>
+    <div class="logo">VIGILANTE</div>
+
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="download.html">Download</a>
+        <a href="sobre.html">Sobre</a>
+    </nav>
+
+    <div class="user">
+        <img src="img/usuario.png" id="userIcon">
+
+        <div class="user-menu" id="userMenu">
+            <a href="conta.html">Perfil</a>
+            <a href="configuracao.html" class="ativo">Configurações</a>
+            <a href="#">Sair</a>
+        </div>
+    </div>
+</header>
+
+<section class="pagina">
+
+<div class="account-container">
+
+<div class="account-left">
+
+<h1>Configurações</h1>
+<p>Gerencie preferências do sistema e ajustes da sua conta</p>
+
+<div class="account-info">
+<p>Alterações são aplicadas apenas visualmente (modo simulado)</p>
+</div>
+
+</div>
+
+<div class="account-right">
+
+<div class="card settings-box">
+
+<h2>Preferências</h2>
+
+<div class="setting-item">
+<span>Modo escuro</span>
+<label class="switch">
+<input type="checkbox" id="darkToggle" checked>
+<span class="slider-toggle"></span>
+</label>
+</div>
+
+<div class="setting-item">
+<span>Animações do sistema</span>
+<label class="switch">
+<input type="checkbox" id="animToggle" checked>
+<span class="slider-toggle"></span>
+</label>
+</div>
+
+<div class="setting-item">
+<span>Notificações</span>
+<label class="switch">
+<input type="checkbox" id="notifToggle">
+<span class="slider-toggle"></span>
+</label>
+</div>
+
+<button class="btn primary" id="saveSettings">Salvar alterações</button>
+
+<div id="configMsg"></div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Vigilante Security
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
