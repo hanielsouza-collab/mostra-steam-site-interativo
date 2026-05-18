@@ -110,7 +110,7 @@ O projeto recebeu melhorias para proporcionar melhor experiência ao usuário:
 - Melhor distribuição de conteúdo
 - Página atual destacada no menu
 
-## 📸 Prints do Sistema
+## Prints do Sistema
 
 Adicionar imagens do sistema abaixo:
 
@@ -123,6 +123,6 @@ Adicionar imagens do sistema abaixo:
 ### Tela de Cadastro
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/46cb2a3f-b832-48a0-a20e-2c4110fadd23" />
 
-## 📌 Considerações Finais
+## Considerações Finais
 
 O Vigilante foi desenvolvido com o objetivo de aplicar conhecimentos de desenvolvimento Front-End, autenticação utilizando LocalStorage, manipulação do DOM, eventos JavaScript e organização profissional de projetos no GitHub.
