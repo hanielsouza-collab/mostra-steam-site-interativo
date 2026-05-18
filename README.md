@@ -3,22 +3,22 @@ Haniel Sousa e Souza <haniel.souza@ba.estudante.senai.br>
 15:18 (há 0 minuto)
 para hanielshz@gmail.com
 
-# 🛡️ Projeto Vigilante
+# Projeto Vigilante
 
-## 📌 Integrantes
+## Integrantes
 
 - Haniel Sousa
 - Matheus Pereira
 - Kaique de Souza
 - Gabriel Henrique
 
-## 📖 Descrição do Sistema
+## Descrição do Sistema
 
 O Vigilante é um sistema desenvolvido com foco no monitoramento e acompanhamento das atividades realizadas nos computadores de uma empresa. O sistema tem como objetivo auxiliar na análise de produtividade, exibindo informações sobre acessos realizados, programas utilizados e desempenho entre os computadores monitorados.
 
 A proposta do projeto é oferecer uma solução simples e eficiente para supervisão computacional, funcionando como uma ferramenta de apoio à gestão e organização do ambiente corporativo.
 
-## 🎯 Objetivo do Projeto
+## Objetivo do Projeto
 
 O principal objetivo do projeto é criar um sistema web capaz de:
 
@@ -30,7 +30,7 @@ O principal objetivo do projeto é criar um sistema web capaz de:
 
 Além disso, o sistema foi aprimorado para incluir autenticação Front-End e melhor experiência de usuário.
 
-## 💻 Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 - HTML5
 - CSS3
@@ -39,7 +39,7 @@ Além disso, o sistema foi aprimorado para incluir autenticação Front-End e me
 - DOM
 - Git e GitHub
 
-## 📂 Estrutura do Projeto
+## Estrutura do Projeto
 
 ```txt
 projeto-vigilante/
@@ -60,12 +60,12 @@ projeto-vigilante/
 └── README.md
 ```
 
-## 📄 Estrutura das Páginas
+## Estrutura das Páginas
 
-### 🏠 index.html
+### index.html
 Página principal do sistema, contendo informações do projeto, navegação e exibição dos dados simulados de monitoramento.
 
-### 🔐 login.html
+### login.html
 Tela de login responsável pela autenticação do usuário.
 
 Funcionalidades:
@@ -74,7 +74,7 @@ Funcionalidades:
 - Entrada no sistema
 - Sessão de usuário
 
-### 📝 cadastro.html
+### cadastro.html
 Tela responsável pelo cadastro de novos usuários.
 
 Campos:
@@ -99,7 +99,7 @@ Os dados são armazenados utilizando **LocalStorage**.
 - Melhorias de UX/UI
 - Destaque da página atual no menu
 
-## 🎨 Melhorias de UX/UI
+## Melhorias de UX/UI
 
 O projeto recebeu melhorias para proporcionar melhor experiência ao usuário:
 
@@ -115,7 +115,7 @@ O projeto recebeu melhorias para proporcionar melhor experiência ao usuário:
 Adicionar imagens do sistema abaixo:
 
 ### Tela Inicial
-![Tela Inicial](./assets/imagens/home.png)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/cc1077cb-8e69-49e2-ad6d-dfbe461875e8" />
 
 ### Tela de Login
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0317099d-f47e-4854-b703-ba2bead73ed6" />
