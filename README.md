@@ -118,32 +118,10 @@ Adicionar imagens do sistema abaixo:
 ![Tela Inicial](./assets/imagens/home.png)
 
 ### Tela de Login
-![Tela Login](./assets/imagens/login.png)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0317099d-f47e-4854-b703-ba2bead73ed6" />
 
 ### Tela de Cadastro
-![Tela Cadastro](./assets/imagens/cadastro.png)
-
-## 🔗 Repositório GitHub
-
-Cole aqui o link do repositório:
-
-```txt
-https://github.com/seu-usuario/projeto-vigilante
-```
-
-## 🚀 Como Executar o Projeto
-
-1. Faça o download do projeto ou clone o repositório:
-
-```bash
-git clone LINK_DO_REPOSITORIO
-```
-
-2. Abra o arquivo `index.html` no navegador.
-
-3. Utilize o sistema de cadastro para criar uma conta.
-
-4. Faça login para acessar as funcionalidades do sistema.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/46cb2a3f-b832-48a0-a20e-2c4110fadd23" />
 
 ## 📌 Considerações Finais
 
