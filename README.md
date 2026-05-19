@@ -1,8 +1,3 @@
-
-Haniel Sousa e Souza <haniel.souza@ba.estudante.senai.br>
-15:18 (há 0 minuto)
-para hanielshz@gmail.com
-
 # Projeto Vigilante
 
 ## Integrantes
